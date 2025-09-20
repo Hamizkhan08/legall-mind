@@ -1,0 +1,9 @@
+streamlit
+transformers
+torch
+sentence-transformers
+python-docx
+PyPDF2
+nltk
+pandas
+faiss-cpu
